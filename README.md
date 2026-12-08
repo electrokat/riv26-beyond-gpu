@@ -11,12 +11,7 @@
    https://github.com/electrokat/riv26-beyond-gpu/tree/main/global-gpu-finder-v4
 
 
-**4. Latitude.sh Private AI workshop**\
-   How to setup a private AI environment using open-weight models on VMs\
-   https://github.com/electrokat/lsh-private-ai-workshop
-
-
-**6. The GPU Ibis Game**\
+**4. The GPU Ibis Game**\
    Learn all about GPUs with the Ibis GPU game by eliminating blockers in the office
 
    
